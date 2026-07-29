@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+package-lock.json
+__pycache__/
+*.pyc
+
+# Build outputs
+out/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Assets (add your own)
+assets/*.mp4
+assets/*.mov
+assets/*.png
