@@ -2,6 +2,8 @@
 
 AI video is 80% there. This is the last 20%.
 
+**August 2026 Update**: Major new features for the multi-model era — Kling 3.0 native audio sync, Veo 3.1 lip-sync dialogue polishing, Runway Gen-4.5 character continuity fixes, LTX ID-LoRA integration, and Wan 2.1 local pipeline support.
+
 If you've generated AI video that's almost client-ready but needs timing adjustments, text overlays, sound design, or compositing polish, this repo is for you.
 
 **What you get in 2 minutes:**
